@@ -1,0 +1,11 @@
+name: shiny
+title:
+username:
+account: throwaway
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 7885470
+bundleId: 6632920
+url: https://throwaway.shinyapps.io/shiny/
+when: 1670956775.91797
+lastSyncTime: 1670956775.91798
